@@ -1,0 +1,27 @@
+{
+  "base": {
+    "repo_id": "OpenOneRec/OneReason-0.8B-pretrain-competition",
+    "revision": "5a0a9ec5c601c268bb2300d99baa7a4ad526ab0c",
+    "weight_file": "model.safetensors",
+    "bytes": 1602902800,
+    "sha256": "28e66d2ec528473d335ede2b3faa08eddc53eb8ec93747a449e5e7ec812ede90",
+    "kind": "base",
+    "expected_vocab_size": 176253
+  },
+  "stage1": {
+    "repo_id": "crazyzzz/onereason-0.6b-stage1-score0974",
+    "revision": "2945e55e9ae6e6c769653de80a3fc0c76a15dbe5",
+    "weight_file": "adapter_model.safetensors",
+    "bytes": 80792456,
+    "sha256": "eebdabc677df48ac70e09149d098a9450c60b09092cf4d07f53e795e54d81298",
+    "kind": "lora_adapter"
+  },
+  "stage2": {
+    "repo_id": "crazyzzz/onereason-0.6b-stage2-score1022",
+    "revision": "e37921a0c72c53554e4e1e54dd796feea6e89313",
+    "weight_file": "adapter_model.safetensors",
+    "bytes": 80792456,
+    "sha256": "d795d023ef717a607c543f0cbb69d2fb64d8d4d664d82b7053dec63d13f0577a",
+    "kind": "lora_adapter"
+  }
+}

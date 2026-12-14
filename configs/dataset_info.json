@@ -1,0 +1,15 @@
+{
+  "personal_sft_v1": {
+    "file_name": "sft-pilot-v1-train.jsonl",
+    "formatting": "sharegpt",
+    "columns": {
+      "messages": "messages"
+    },
+    "tags": {
+      "role_tag": "role",
+      "content_tag": "content",
+      "user_tag": "user",
+      "assistant_tag": "assistant"
+    }
+  }
+}

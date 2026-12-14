@@ -1,0 +1,8 @@
+{
+  "pairs": 448,
+  "reconstructed_positive_sets_with_duplicates": 0,
+  "median_rejected_f1": 0.5,
+  "median_rejected_minus_positive_answer_tokens": 0.0,
+  "min_f1": 0.3333333333333333,
+  "max_f1": 0.9024390243902439
+}

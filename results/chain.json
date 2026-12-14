@@ -1,0 +1,23 @@
+{
+  "adapter_sha256": "7e69a6881d5e8936fe08fbcb2d1d4a1f2bc50c8d2521505bc3d2beb9a1c9cf39",
+  "parent_adapter_sha256": "75ffa2ad16df7823e34254be4a1b3b66fbee3f8e73fcde15f6c4f2dc89f741c8",
+  "tasks": {
+    "challenge_evolution_action_select": 128,
+    "challenge_evolution_topic_gen": 384,
+    "replay_prod": 28,
+    "replay_living": 28,
+    "replay_ad": 28,
+    "replay_knowledge": 16,
+    "replay_video": 28
+  },
+  "tokens": {
+    "chosen": 112176,
+    "weighted_event_actions": 12674,
+    "rejected": 10874,
+    "prompt": 2424781
+  },
+  "train_sha256": "1f77ca005df8a1c7c631bf82fd41699c3cb8ede2b0bb84d9d685926fc3bb9e9f",
+  "optimizer_steps": 160,
+  "wall_seconds": 614.315945956856,
+  "peak_allocated_mib": 4506.42431640625
+}

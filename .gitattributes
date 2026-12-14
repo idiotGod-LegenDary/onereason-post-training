@@ -1,0 +1,3 @@
+* text=auto eol=lf
+configs/official-v3.1-128x7.json -text whitespace=cr-at-eol
+configs/onereason_sft_sources.json -text whitespace=cr-at-eol

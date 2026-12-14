@@ -1,0 +1,22 @@
+{
+  "name": "onereason-v3.1-128x7",
+  "official_code_revision": "89e09b0b8e4cd3e584ba70c2f46728e250e705b7",
+  "official_data_revision": "696c54606ecab09c8d9482294197886287871bc2",
+  "seed": 42,
+  "official_tasks": [
+    "challenge_recommendation_video_full",
+    "challenge_recommendation_product",
+    "challenge_recommendation_ad",
+    "challenge_recommendation_live",
+    "challenge_evolution_action_select",
+    "challenge_evolution_topic_gen",
+    "challenge_common_sense"
+  ],
+  "recommendation_candidates": {
+    "think": 32,
+    "nothink": 32
+  },
+  "recommendation_pid_strategy": "max_pid",
+  "topic_nli": false,
+  "historical_leaderboard_comparable": false
+}

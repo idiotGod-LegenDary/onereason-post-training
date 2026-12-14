@@ -1,0 +1,804 @@
+{
+  "subset_manifest_sha256": "c6e5dcc95c219e10cf3afeb437e397fbb761da66784474d88c902a52cd7866d6",
+  "rows": 896,
+  "models": {
+    "Base": {
+      "scores": {
+        "challenge_evolution_action_select": 0.0,
+        "challenge_evolution_topic_gen": 0.0063720202304242135,
+        "challenge_recommendation_product": 0.0234375,
+        "challenge_recommendation_video_full": 0.0,
+        "challenge_recommendation_ad": 0.125,
+        "challenge_recommendation_live": 0.09375,
+        "challenge_common_sense": 0.4296875
+      },
+      "paired": {
+        "I13": {
+          "challenge_evolution_action_select": {
+            "delta": -0.4070168563397663,
+            "ci95": [
+              -0.4578355068305095,
+              -0.35822641901301583
+            ],
+            "wins": 0,
+            "losses": 107,
+            "ties": 21
+          },
+          "challenge_evolution_topic_gen": {
+            "delta": -0.081612781910296,
+            "ci95": [
+              -0.10668325999845213,
+              -0.058451919145311726
+            ],
+            "wins": 2,
+            "losses": 40,
+            "ties": 86
+          },
+          "challenge_recommendation_product": {
+            "delta": 0.0,
+            "ci95": [
+              -0.0234375,
+              0.0234375
+            ],
+            "wins": 1,
+            "losses": 1,
+            "ties": 126
+          },
+          "challenge_recommendation_video_full": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "losses": 0,
+            "ties": 128
+          },
+          "challenge_recommendation_ad": {
+            "delta": 0.015625,
+            "ci95": [
+              -0.03125,
+              0.0625
+            ],
+            "wins": 6,
+            "losses": 4,
+            "ties": 118
+          },
+          "challenge_recommendation_live": {
+            "delta": -0.03125,
+            "ci95": [
+              -0.0703125,
+              0.0
+            ],
+            "wins": 1,
+            "losses": 5,
+            "ties": 122
+          },
+          "challenge_common_sense": {
+            "delta": 0.0078125,
+            "ci95": [
+              -0.0859375,
+              0.1015625
+            ],
+            "wins": 19,
+            "losses": 18,
+            "ties": 91
+          }
+        },
+        "step900": {
+          "challenge_evolution_action_select": {
+            "delta": -0.2379820150915444,
+            "ci95": [
+              -0.28683773630102105,
+              -0.19120233487766022
+            ],
+            "wins": 0,
+            "losses": 69,
+            "ties": 59
+          },
+          "challenge_evolution_topic_gen": {
+            "delta": -0.048829185421230506,
+            "ci95": [
+              -0.06636041024209648,
+              -0.032274391573117955
+            ],
+            "wins": 3,
+            "losses": 30,
+            "ties": 95
+          },
+          "challenge_recommendation_product": {
+            "delta": -0.015625,
+            "ci95": [
+              -0.0390625,
+              0.0
+            ],
+            "wins": 0,
+            "losses": 2,
+            "ties": 126
+          },
+          "challenge_recommendation_video_full": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "losses": 0,
+            "ties": 128
+          },
+          "challenge_recommendation_ad": {
+            "delta": 0.0234375,
+            "ci95": [
+              -0.03125,
+              0.078125
+            ],
+            "wins": 8,
+            "losses": 5,
+            "ties": 115
+          },
+          "challenge_recommendation_live": {
+            "delta": -0.0234375,
+            "ci95": [
+              -0.0703125,
+              0.0234375
+            ],
+            "wins": 3,
+            "losses": 6,
+            "ties": 119
+          },
+          "challenge_common_sense": {
+            "delta": 0.0390625,
+            "ci95": [
+              -0.046875,
+              0.1328125
+            ],
+            "wins": 20,
+            "losses": 15,
+            "ties": 93
+          }
+        }
+      }
+    },
+    "Stage1": {
+      "scores": {
+        "challenge_evolution_action_select": 0.25400365736801833,
+        "challenge_evolution_topic_gen": 0.04055002963314696,
+        "challenge_recommendation_product": 0.046875,
+        "challenge_recommendation_video_full": 0.0,
+        "challenge_recommendation_ad": 0.125,
+        "challenge_recommendation_live": 0.140625,
+        "challenge_common_sense": 0.3984375
+      },
+      "paired": {
+        "I13": {
+          "challenge_evolution_action_select": {
+            "delta": -0.15301319897174798,
+            "ci95": [
+              -0.20662390835023678,
+              -0.09913705951034531
+            ],
+            "wins": 35,
+            "losses": 78,
+            "ties": 15
+          },
+          "challenge_evolution_topic_gen": {
+            "delta": -0.04743477250757325,
+            "ci95": [
+              -0.07654172115603024,
+              -0.018607665794464195
+            ],
+            "wins": 16,
+            "losses": 38,
+            "ties": 74
+          },
+          "challenge_recommendation_product": {
+            "delta": 0.0234375,
+            "ci95": [
+              0.0,
+              0.0546875
+            ],
+            "wins": 3,
+            "losses": 0,
+            "ties": 125
+          },
+          "challenge_recommendation_video_full": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "losses": 0,
+            "ties": 128
+          },
+          "challenge_recommendation_ad": {
+            "delta": 0.015625,
+            "ci95": [
+              -0.0234375,
+              0.0546875
+            ],
+            "wins": 4,
+            "losses": 2,
+            "ties": 122
+          },
+          "challenge_recommendation_live": {
+            "delta": 0.015625,
+            "ci95": [
+              -0.015625,
+              0.046875
+            ],
+            "wins": 3,
+            "losses": 1,
+            "ties": 124
+          },
+          "challenge_common_sense": {
+            "delta": -0.0234375,
+            "ci95": [
+              -0.1171875,
+              0.0703125
+            ],
+            "wins": 17,
+            "losses": 20,
+            "ties": 91
+          }
+        },
+        "step900": {
+          "challenge_evolution_action_select": {
+            "delta": 0.01602164227647393,
+            "ci95": [
+              -0.03847515110767839,
+              0.070863582913737
+            ],
+            "wins": 61,
+            "losses": 47,
+            "ties": 20
+          },
+          "challenge_evolution_topic_gen": {
+            "delta": -0.01465117601850776,
+            "ci95": [
+              -0.03659663746691485,
+              0.007406702704816833
+            ],
+            "wins": 18,
+            "losses": 27,
+            "ties": 83
+          },
+          "challenge_recommendation_product": {
+            "delta": 0.0078125,
+            "ci95": [
+              0.0,
+              0.0234375
+            ],
+            "wins": 1,
+            "losses": 0,
+            "ties": 127
+          },
+          "challenge_recommendation_video_full": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "losses": 0,
+            "ties": 128
+          },
+          "challenge_recommendation_ad": {
+            "delta": 0.0234375,
+            "ci95": [
+              -0.0234375,
+              0.078125
+            ],
+            "wins": 7,
+            "losses": 4,
+            "ties": 117
+          },
+          "challenge_recommendation_live": {
+            "delta": 0.0234375,
+            "ci95": [
+              -0.0078125,
+              0.0625
+            ],
+            "wins": 4,
+            "losses": 1,
+            "ties": 123
+          },
+          "challenge_common_sense": {
+            "delta": 0.0078125,
+            "ci95": [
+              -0.0859375,
+              0.109375
+            ],
+            "wins": 21,
+            "losses": 20,
+            "ties": 87
+          }
+        }
+      }
+    },
+    "Stage2": {
+      "scores": {
+        "challenge_evolution_action_select": 0.21959886691975242,
+        "challenge_evolution_topic_gen": 0.057619391599935676,
+        "challenge_recommendation_product": 0.046875,
+        "challenge_recommendation_video_full": 0.0,
+        "challenge_recommendation_ad": 0.0859375,
+        "challenge_recommendation_live": 0.1328125,
+        "challenge_common_sense": 0.4375
+      },
+      "paired": {
+        "I13": {
+          "challenge_evolution_action_select": {
+            "delta": -0.1874179894200139,
+            "ci95": [
+              -0.24176378591452766,
+              -0.13368036606979022
+            ],
+            "wins": 28,
+            "losses": 84,
+            "ties": 16
+          },
+          "challenge_evolution_topic_gen": {
+            "delta": -0.030365410540784545,
+            "ci95": [
+              -0.05947933701070758,
+              -0.0016342072857533712
+            ],
+            "wins": 23,
+            "losses": 35,
+            "ties": 70
+          },
+          "challenge_recommendation_product": {
+            "delta": 0.0234375,
+            "ci95": [
+              0.0,
+              0.0546875
+            ],
+            "wins": 3,
+            "losses": 0,
+            "ties": 125
+          },
+          "challenge_recommendation_video_full": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "losses": 0,
+            "ties": 128
+          },
+          "challenge_recommendation_ad": {
+            "delta": -0.0234375,
+            "ci95": [
+              -0.0546875,
+              0.0
+            ],
+            "wins": 0,
+            "losses": 3,
+            "ties": 125
+          },
+          "challenge_recommendation_live": {
+            "delta": 0.0078125,
+            "ci95": [
+              -0.0234375,
+              0.0390625
+            ],
+            "wins": 3,
+            "losses": 2,
+            "ties": 123
+          },
+          "challenge_common_sense": {
+            "delta": 0.015625,
+            "ci95": [
+              -0.078125,
+              0.109375
+            ],
+            "wins": 19,
+            "losses": 17,
+            "ties": 92
+          }
+        },
+        "step900": {
+          "challenge_evolution_action_select": {
+            "delta": -0.01838314817179197,
+            "ci95": [
+              -0.07388747663933634,
+              0.03822237938302413
+            ],
+            "wins": 46,
+            "losses": 49,
+            "ties": 33
+          },
+          "challenge_evolution_topic_gen": {
+            "delta": 0.00241818594828095,
+            "ci95": [
+              -0.021989614984708708,
+              0.026785796356009663
+            ],
+            "wins": 24,
+            "losses": 26,
+            "ties": 78
+          },
+          "challenge_recommendation_product": {
+            "delta": 0.0078125,
+            "ci95": [
+              0.0,
+              0.0234375
+            ],
+            "wins": 1,
+            "losses": 0,
+            "ties": 127
+          },
+          "challenge_recommendation_video_full": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "losses": 0,
+            "ties": 128
+          },
+          "challenge_recommendation_ad": {
+            "delta": -0.015625,
+            "ci95": [
+              -0.0625,
+              0.0234375
+            ],
+            "wins": 3,
+            "losses": 5,
+            "ties": 120
+          },
+          "challenge_recommendation_live": {
+            "delta": 0.015625,
+            "ci95": [
+              -0.0234375,
+              0.0546875
+            ],
+            "wins": 4,
+            "losses": 2,
+            "ties": 122
+          },
+          "challenge_common_sense": {
+            "delta": 0.046875,
+            "ci95": [
+              -0.046875,
+              0.140625
+            ],
+            "wins": 22,
+            "losses": 16,
+            "ties": 90
+          }
+        }
+      }
+    },
+    "I13": {
+      "scores": {
+        "challenge_evolution_action_select": 0.4070168563397663,
+        "challenge_evolution_topic_gen": 0.08798480214072024,
+        "challenge_recommendation_product": 0.0234375,
+        "challenge_recommendation_video_full": 0.0,
+        "challenge_recommendation_ad": 0.109375,
+        "challenge_recommendation_live": 0.125,
+        "challenge_common_sense": 0.421875
+      },
+      "paired": {
+        "step900": {
+          "challenge_evolution_action_select": {
+            "delta": 0.16903484124822193,
+            "ci95": [
+              0.1201834925732669,
+              0.21932848783530362
+            ],
+            "wins": 87,
+            "losses": 23,
+            "ties": 18
+          },
+          "challenge_evolution_topic_gen": {
+            "delta": 0.032783596489065495,
+            "ci95": [
+              0.0050605304720426755,
+              0.060971336629403315
+            ],
+            "wins": 34,
+            "losses": 21,
+            "ties": 73
+          },
+          "challenge_recommendation_product": {
+            "delta": -0.015625,
+            "ci95": [
+              -0.046875,
+              0.015625
+            ],
+            "wins": 1,
+            "losses": 3,
+            "ties": 124
+          },
+          "challenge_recommendation_video_full": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "losses": 0,
+            "ties": 128
+          },
+          "challenge_recommendation_ad": {
+            "delta": 0.0078125,
+            "ci95": [
+              -0.0390625,
+              0.0546875
+            ],
+            "wins": 6,
+            "losses": 5,
+            "ties": 117
+          },
+          "challenge_recommendation_live": {
+            "delta": 0.0078125,
+            "ci95": [
+              -0.015625,
+              0.0390625
+            ],
+            "wins": 2,
+            "losses": 1,
+            "ties": 125
+          },
+          "challenge_common_sense": {
+            "delta": 0.03125,
+            "ci95": [
+              -0.0625,
+              0.125
+            ],
+            "wins": 22,
+            "losses": 18,
+            "ties": 88
+          }
+        }
+      }
+    },
+    "step900": {
+      "scores": {
+        "challenge_evolution_action_select": 0.2379820150915444,
+        "challenge_evolution_topic_gen": 0.05520120565165473,
+        "challenge_recommendation_product": 0.0390625,
+        "challenge_recommendation_video_full": 0.0,
+        "challenge_recommendation_ad": 0.1015625,
+        "challenge_recommendation_live": 0.1171875,
+        "challenge_common_sense": 0.390625
+      },
+      "paired": {
+        "I13": {
+          "challenge_evolution_action_select": {
+            "delta": -0.16903484124822193,
+            "ci95": [
+              -0.21932848783530362,
+              -0.12018349257326692
+            ],
+            "wins": 23,
+            "losses": 87,
+            "ties": 18
+          },
+          "challenge_evolution_topic_gen": {
+            "delta": -0.032783596489065495,
+            "ci95": [
+              -0.06097133662940332,
+              -0.005060530472042686
+            ],
+            "wins": 21,
+            "losses": 34,
+            "ties": 73
+          },
+          "challenge_recommendation_product": {
+            "delta": 0.015625,
+            "ci95": [
+              -0.015625,
+              0.046875
+            ],
+            "wins": 3,
+            "losses": 1,
+            "ties": 124
+          },
+          "challenge_recommendation_video_full": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "losses": 0,
+            "ties": 128
+          },
+          "challenge_recommendation_ad": {
+            "delta": -0.0078125,
+            "ci95": [
+              -0.0546875,
+              0.0390625
+            ],
+            "wins": 5,
+            "losses": 6,
+            "ties": 117
+          },
+          "challenge_recommendation_live": {
+            "delta": -0.0078125,
+            "ci95": [
+              -0.0390625,
+              0.015625
+            ],
+            "wins": 1,
+            "losses": 2,
+            "ties": 125
+          },
+          "challenge_common_sense": {
+            "delta": -0.03125,
+            "ci95": [
+              -0.125,
+              0.0625
+            ],
+            "wins": 18,
+            "losses": 22,
+            "ties": 88
+          }
+        }
+      }
+    },
+    "I13 continuation": {
+      "scores": {
+        "challenge_evolution_action_select": 0.42099914372659425,
+        "challenge_evolution_topic_gen": 0.0809875727604233,
+        "challenge_recommendation_product": 0.0234375,
+        "challenge_recommendation_video_full": 0.0,
+        "challenge_recommendation_ad": 0.1171875,
+        "challenge_recommendation_live": 0.125,
+        "challenge_common_sense": 0.5
+      },
+      "paired": {
+        "I13": {
+          "challenge_evolution_action_select": {
+            "delta": 0.013982287386827963,
+            "ci95": [
+              -0.03330183381178088,
+              0.062274594705271406
+            ],
+            "wins": 54,
+            "losses": 49,
+            "ties": 25
+          },
+          "challenge_evolution_topic_gen": {
+            "delta": -0.006997229380296913,
+            "ci95": [
+              -0.03427975740758007,
+              0.019597005249907345
+            ],
+            "wins": 28,
+            "losses": 32,
+            "ties": 68
+          },
+          "challenge_recommendation_product": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "losses": 0,
+            "ties": 128
+          },
+          "challenge_recommendation_video_full": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "losses": 0,
+            "ties": 128
+          },
+          "challenge_recommendation_ad": {
+            "delta": 0.0078125,
+            "ci95": [
+              -0.015625,
+              0.0390625
+            ],
+            "wins": 2,
+            "losses": 1,
+            "ties": 125
+          },
+          "challenge_recommendation_live": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "losses": 0,
+            "ties": 128
+          },
+          "challenge_common_sense": {
+            "delta": 0.078125,
+            "ci95": [
+              -0.0078125,
+              0.171875
+            ],
+            "wins": 23,
+            "losses": 13,
+            "ties": 92
+          }
+        },
+        "step900": {
+          "challenge_evolution_action_select": {
+            "delta": 0.18301712863504987,
+            "ci95": [
+              0.13161213076736258,
+              0.23483679943411356
+            ],
+            "wins": 81,
+            "losses": 27,
+            "ties": 20
+          },
+          "challenge_evolution_topic_gen": {
+            "delta": 0.02578636710876858,
+            "ci95": [
+              0.0011213048298241743,
+              0.05078378628619134
+            ],
+            "wins": 33,
+            "losses": 22,
+            "ties": 73
+          },
+          "challenge_recommendation_product": {
+            "delta": -0.015625,
+            "ci95": [
+              -0.046875,
+              0.015625
+            ],
+            "wins": 1,
+            "losses": 3,
+            "ties": 124
+          },
+          "challenge_recommendation_video_full": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "wins": 0,
+            "losses": 0,
+            "ties": 128
+          },
+          "challenge_recommendation_ad": {
+            "delta": 0.015625,
+            "ci95": [
+              -0.0390625,
+              0.0703125
+            ],
+            "wins": 7,
+            "losses": 5,
+            "ties": 116
+          },
+          "challenge_recommendation_live": {
+            "delta": 0.0078125,
+            "ci95": [
+              -0.015625,
+              0.0390625
+            ],
+            "wins": 2,
+            "losses": 1,
+            "ties": 125
+          },
+          "challenge_common_sense": {
+            "delta": 0.109375,
+            "ci95": [
+              0.015625,
+              0.203125
+            ],
+            "wins": 27,
+            "losses": 13,
+            "ties": 88
+          }
+        }
+      }
+    }
+  }
+}

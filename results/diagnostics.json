@@ -1,0 +1,44 @@
+{
+  "step900": {
+    "challenge_evolution_action_select": {
+      "rows": 128,
+      "scoreable_nonempty": 78,
+      "mean_f1_when_nonempty": 0.39053458886817544,
+      "mean_f1_all": 0.2379820150915444,
+      "generation_cap_hits": 50,
+      "output_tokens_median": 103.0,
+      "output_tokens_max": 4096
+    },
+    "challenge_evolution_topic_gen": {
+      "rows": 128,
+      "mean_f1_all": 0.05520120565165472,
+      "generation_cap_hits": 0,
+      "output_tokens_median": 235.5,
+      "output_tokens_max": 429,
+      "valid_json_event_list": 117,
+      "nonzero_event_alignment": 32,
+      "mean_f1_on_positive_alignment": 0.22080482260661888
+    }
+  },
+  "i13": {
+    "challenge_evolution_action_select": {
+      "rows": 128,
+      "scoreable_nonempty": 118,
+      "mean_f1_when_nonempty": 0.44150981026686514,
+      "mean_f1_all": 0.4070168563397663,
+      "generation_cap_hits": 10,
+      "output_tokens_median": 61.0,
+      "output_tokens_max": 4096
+    },
+    "challenge_evolution_topic_gen": {
+      "rows": 128,
+      "mean_f1_all": 0.08798480214072021,
+      "generation_cap_hits": 0,
+      "output_tokens_median": 235.5,
+      "output_tokens_max": 327,
+      "valid_json_event_list": 120,
+      "nonzero_event_alignment": 41,
+      "mean_f1_on_positive_alignment": 0.2746842603417607
+    }
+  }
+}
